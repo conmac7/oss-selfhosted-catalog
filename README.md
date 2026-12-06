@@ -38,6 +38,7 @@ Finally, the aim of this collection is not to catalog every single open-source a
         - [phpMyAdmin](#php-my-admin)<p id="unused"></p>
         - [Remotely](#remotely)<p id="unused"></p>
         - [RustDesk](#rustdesk)<p id="unused"></p>
+        - [SiteWatcher](#sitewatcher)
         - [Webmin](#webmin)<p id="agents-llmz"></p>
         - [Zabbix](#zabbix)</p><br>
     - [Agents- AI - Automation - LLMs](#agents-llm)<p id="unused"></p>
@@ -507,6 +508,15 @@ A remote desktop software, the open source TeamViewer alternative, works out of 
 - TCP Tunneling
 <div align="center"> <img src="/images/rustdesk.png" width="800" /></a> </div>
 <div align="center"><a href="#license"><img src="/images/back-to-top_v1.png" width="120" /><a href="#adminn"><img src="/images/back-to-current.png" width="120" /></div>
+<br><br>
+<h3 id="sitewatcher"> SITEWATCHER </h3>
+
+>Links: [Public demo](https://monitoring.kurkov.dev/demo) | [Source and setup](https://github.com/NikKurkov/sitewatcher)
+
+A self-hosted website monitor with uptime and response-time history, TLS certificate and domain expiry checks, and public status pages. MIT-licensed; Docker Compose runs the web app and check worker with a shared SQLite data volume.
+
+<div align="center"><img src="https://raw.githubusercontent.com/NikKurkov/sitewatcher/main/docs/screenshots/readme-history-dark-en.png" width="800" alt="SiteWatcher website history and check details" /></div>
+<div align="center"><a href="#adminn">Back to section</a></div>
 <br><br>
 <h3 id="webmin"> WEBMIN </h3>
 
